@@ -1,65 +1,114 @@
-# Pinboard Gallery
+# KIRUBAKARAN P - CSE Portfolio
 
-A modern, responsive Pinterest-style gallery built with HTML, CSS, and TypeScript.
+A professional portfolio website showcasing skills, projects, and expertise as a Computer Science Engineering student and Full-Stack Developer.
 
-## Features
+## 🎯 About Me
 
-- 🎨 **Responsive Grid Layout** - Elegant masonry-style grid that adapts to any screen size
-- ⚡ **Animated Load** - Smooth animations for visual appeal
-- 🔍 **Search Functionality** - Filter and search through gallery content
-- 📱 **Mobile Friendly** - Fully optimized for all devices
-- ✨ **Modern Design** - Clean, professional interface inspired by Pinterest
+I'm a passionate CSE student and developer with expertise in building modern web applications, mobile solutions, and AI/ML systems. I love open-source development and continuous learning.
 
-## Getting Started
+## ✨ Features
+
+- 🎨 **Modern Design** - Clean, professional, and responsive portfolio layout
+- 📱 **Fully Responsive** - Optimized for all devices (desktop, tablet, mobile)
+- 🔗 **GitHub Integration** - Links to all public projects and repositories
+- ⚡ **Smooth Navigation** - Seamless scroll navigation between sections
+- 🎭 **Interactive Elements** - Engaging hover effects and animations
+- 📊 **Skills Showcase** - Organized display of technical skills
+
+## 🛠️ Tech Stack
+
+### Frontend
+- HTML5 - Semantic markup
+- CSS3 - Modern styling with animations
+- TypeScript - Type-safe JavaScript
+
+### Skills
+- **Web Development**: HTML, CSS, JavaScript, React, TypeScript, Node.js, Express
+- **Mobile Development**: Flutter, React Native
+- **DevOps & Cloud**: Docker, AWS, GCP, CI/CD, Vercel
+- **Data & ML**: Python, Machine Learning, Disease Detection
+
+## 📂 Project Showcase
+
+### 1. Tea Factory Management
+- **Tech**: JavaScript
+- **Description**: Information sharing system for tea factory operations
+- **Live**: [tea-factory.vercel.app](https://tea-factory.vercel.app)
+- **Repo**: [GitHub](https://github.com/KIRUBAKARAN-777/tea-factory)
+
+### 2. Disease Detection System
+- **Tech**: Python, Machine Learning
+- **Description**: ML model for disease detection and analysis
+- **Repo**: [GitHub](https://github.com/KIRUBAKARAN-777/Disease-detection-)
+
+### 3. MCQs Portal
+- **Tech**: HTML
+- **Description**: Competitive exam preparation platform
+- **Live**: [ncc-2-iota.vercel.app](https://ncc-2-iota.vercel.app)
+- **Repo**: [GitHub](https://github.com/KIRUBAKARAN-777/NCC)
+
+### 4. Audio Downloader
+- **Tech**: Python
+- **Description**: MP3 downloader utility
+- **Repo**: [GitHub](https://github.com/KIRUBAKARAN-777/song-)
+
+## 🚀 Getting Started
 
 ### Prerequisites
 - A modern web browser
-- Node.js (optional, for development)
+- Node.js (optional, for local development)
 
-### Installation
+### Installation & Running
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/pinboard-gallery.git
-cd pinboard-gallery
+git clone https://github.com/KIRUBAKARAN-777/portfolio.git
+cd portfolio
 ```
 
 2. Open in your browser:
 ```bash
-# Option 1: Simply open index.html in your browser
+# Option 1: Direct file access
 open index.html
 
-# Option 2: Use a local development server
+# Option 2: Local development server
 npx serve
 # or
 python -m http.server 8000
 ```
 
-## Project Structure
+## 📁 Project Structure
 
 ```
-pinboard-gallery/
-├── index.html          # Main HTML file
+portfolio/
+├── index.html          # Main portfolio page
 ├── src/
-│   ├── main.ts         # TypeScript application logic
-│   └── styles.css      # Stylesheet
-└── README.md           # This file
+│   ├── main.ts         # TypeScript functionality
+│   └── styles.css      # Styling
+├── README.md           # This file
+└── .gitignore          # Git ignore rules
 ```
 
-## Technologies Used
+## 🎯 Sections
 
-- **HTML5** - Semantic markup
-- **CSS3** - Styling and responsive design
-- **TypeScript** - Type-safe JavaScript
+- **About** - Introduction and headline
+- **Skills** - Technical skills breakdown
+- **Projects** - Featured GitHub projects with links
+- **Contact** - Email and GitHub links
 
-## License
+## 🌐 Live Demo
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+View the live portfolio: [kirubakaran-777.github.io/portfolio](https://kirubakaran-777.github.io/portfolio)
 
-## Author
+## 📧 Contact
 
-Created with ❤️
+- **Email**: [KIRUBAKARAN5659@GMAIL.COM](mailto:KIRUBAKARAN5659@GMAIL.COM)
+- **GitHub**: [@KIRUBAKARAN-777](https://github.com/KIRUBAKARAN-777)
+
+## 📄 License
+
+This project is open source and available under the MIT License.
 
 ---
 
-**Live Demo:** [View on GitHub Pages](https://yourusername.github.io/pinboard-gallery)
+Built with ❤️ | Updated: 2026
