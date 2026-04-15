@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinterest-style Gallery</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">Pinboard</div>
+        <div class="search-bar">
+          <input id="searchInput" type="search" placeholder="Search pins, ideas, or collections" />
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div>
+            <h1>Discover inspiring ideas</h1>
+            <p>Browse a responsive, Pinterest-like layout with custom cards and visual masonry flow.</p>
+          </div>
+          <div class="hero-meta">
+            <span>Grid layout</span>
+            <span>Animated load</span>
+            <span>Fully responsive</span>
+          </div>
+        </section>
+
+        <section class="filters" id="filters"></section>
+
+        <section class="gallery" id="gallery"></section>
+      </main>
+    </div>
+
+    <script type="module" src="src/main.ts"></script>
+  </body>
+</html>
