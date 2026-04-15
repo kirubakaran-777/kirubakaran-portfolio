@@ -3,35 +3,144 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pinterest-style Gallery</title>
+    <title>KIRUBAKARAN P - CSE Portfolio</title>
     <link rel="stylesheet" href="src/styles.css" />
   </head>
   <body>
-    <div class="app-shell">
-      <header class="topbar">
-        <div class="brand">Pinboard</div>
-        <div class="search-bar">
-          <input id="searchInput" type="search" placeholder="Search pins, ideas, or collections" />
-        </div>
+    <div class="portfolio-container">
+      <!-- Navigation & Header -->
+      <header class="header">
+        <nav class="navbar">
+          <div class="logo">
+            <h1>KP</h1>
+          </div>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
       </header>
 
-      <main>
-        <section class="hero">
-          <div>
-            <h1>Discover inspiring ideas</h1>
-            <p>Browse a responsive, Pinterest-like layout with custom cards and visual masonry flow.</p>
+      <!-- Hero Section -->
+      <section id="about" class="hero">
+        <div class="hero-content">
+          <h1>KIRUBAKARAN P</h1>
+          <p class="tagline">Full-Stack Developer | CSE Student | Tech Enthusiast</p>
+          <p class="bio">Building innovative solutions with modern web technologies. Passionate about open-source development and continuous learning.</p>
+          <div class="cta-buttons">
+            <a href="https://github.com/KIRUBAKARAN-777" target="_blank" class="btn btn-primary">GitHub Profile</a>
+            <a href="mailto:KIRUBAKARAN5659@GMAIL.COM" class="btn btn-secondary">Get in Touch</a>
           </div>
-          <div class="hero-meta">
-            <span>Grid layout</span>
-            <span>Animated load</span>
-            <span>Fully responsive</span>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="skills-section">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>🌐 Web Development</h3>
+            <p>HTML, CSS, JavaScript, React, TypeScript, Node.js, Express</p>
           </div>
-        </section>
+          <div class="skill-card">
+            <h3>📱 Mobile Development</h3>
+            <p>Flutter, React Native, Cross-platform development</p>
+          </div>
+          <div class="skill-card">
+            <h3>🚀 DevOps & Cloud</h3>
+            <p>Docker, AWS, GCP, CI/CD, Deployment, Vercel</p>
+          </div>
+          <div class="skill-card">
+            <h3>🤖 Data & ML</h3>
+            <p>Python, Machine Learning, Data Analysis, Disease Detection</p>
+          </div>
+        </div>
+      </section>
 
-        <section class="filters" id="filters"></section>
+      <!-- Projects Section -->
+      <section id="projects" class="projects-section">
+        <h2>Featured Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Tea Factory Management</h3>
+              <span class="badge">JavaScript</span>
+            </div>
+            <p>Information sharing system for tea factory operations. Built with modern web technologies.</p>
+            <div class="project-meta">
+              <span>⭐ Vercel Deployment</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KIRUBAKARAN-777/tea-factory" target="_blank">Code</a>
+              <a href="https://tea-factory.vercel.app" target="_blank">Live Demo</a>
+            </div>
+          </div>
 
-        <section class="gallery" id="gallery"></section>
-      </main>
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Disease Detection System</h3>
+              <span class="badge">ML/Python</span>
+            </div>
+            <p>Machine learning model for disease detection and analysis using advanced algorithms.</p>
+            <div class="project-meta">
+              <span>🤖 AI/ML Project</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KIRUBAKARAN-777/Disease-detection-" target="_blank">Code</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-header">
+              <h3>MCQs Portal</h3>
+              <span class="badge">HTML</span>
+            </div>
+            <p>Multiple Choice Questions portal for competitive exam preparation and assessment.</p>
+            <div class="project-meta">
+              <span>📚 Educational</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KIRUBAKARAN-777/NCC" target="_blank">Code</a>
+              <a href="https://ncc-2-iota.vercel.app" target="_blank">Live Demo</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <div class="project-header">
+              <h3>Audio Downloader</h3>
+              <span class="badge">Python</span>
+            </div>
+            <p>MP3 downloader utility with support for multiple audio formats and sources.</p>
+            <div class="project-meta">
+              <span>🎵 Utility</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KIRUBAKARAN-777/song-" target="_blank">Code</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <h2>Let's Connect</h2>
+        <p>Interested in collaboration or want to discuss a project? Reach out!</p>
+        <div class="contact-info">
+          <a href="mailto:KIRUBAKARAN5659@GMAIL.COM" class="contact-link">
+            <span>📧</span> KIRUBAKARAN5659@GMAIL.COM
+          </a>
+          <a href="https://github.com/KIRUBAKARAN-777" target="_blank" class="contact-link">
+            <span>🔗</span> github.com/KIRUBAKARAN-777
+          </a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>&copy; 2026 KIRUBAKARAN P. All rights reserved. | CSE Student & Developer</p>
+      </footer>
     </div>
 
     <script type="module" src="src/main.ts"></script>
